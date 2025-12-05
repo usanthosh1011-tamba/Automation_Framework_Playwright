@@ -1,0 +1,102 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-to-orange-hrm;navigate-to-landing-page",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Navigate to landing page",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am launching the browser",
+            "match": {
+              "location": "steps\\login.steps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2958473200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter url as \"https://opensource-demo.orangehrmlive.com/\"",
+            "match": {
+              "location": "steps\\login.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4379162799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I enter username field as \"Admin\"",
+            "match": {
+              "location": "steps\\login.steps.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 483472700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I enter password field ad \"admin123\"",
+            "match": {
+              "location": "steps\\login.steps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33587400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I click on login button",
+            "match": {
+              "location": "steps\\login.steps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1666003400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I should see landing page",
+            "match": {
+              "location": "steps\\login.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1115100899
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-to-orange-hrm",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login to Orange HRM",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
